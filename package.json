@@ -4,11 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && vue-tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "node-fetch": "^3.3.2",
     "vite-svg-loader": "^3.6.0",
     "vue": "^3.2.37"
   },
